@@ -1,0 +1,198 @@
+(footprint "AUDIO-SMD_PJ-320D-1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -10.35 -4.000002 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "11bf2a35-4ff2-4670-99e6-02b886f7cfcd")
+		(effects
+			(font
+				(size 0.788669 0.73152)
+				(thickness 0.1524)
+			)
+			(justify left top)
+		)
+	)
+	(property "Value" "AUDIO-SMD_PJ-320D-1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "10eca0a9-0ae3-4bdb-a970-7e7111f0bb74")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/datasheet/PJ-320D/427892.html"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c40d0c7-ee40-4e24-986f-2f82b2033bcf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27087d7b-6a8a-4c05-a777-0b34c4e5aa6d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "ProPrj_power-sensor-module_2026-12-06.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.400133 -2.499944)
+		(end -9.400133 2.500122)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "42ce6c34-b170-4437-aca4-3bd5e22ff360")
+	)
+	(fp_line
+		(start -9.400133 2.499995)
+		(end -7.400137 2.499995)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0a8796e-1edc-47d7-ae8b-67724323b85e")
+	)
+	(fp_line
+		(start -7.400137 -2.499944)
+		(end -9.400133 -2.499944)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b3cd6d6-363d-4e66-b6e0-965ccdd4315e")
+	)
+	(fp_line
+		(start -7.399883 -2.999867)
+		(end -7.399883 3.000121)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "049d5c48-1873-476d-b1e9-d22a8b6c76e6")
+	)
+	(fp_line
+		(start -7.399883 -2.999867)
+		(end -5.18127 -2.999867)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90c65fbe-6b0a-4210-b93e-c1b57d5732aa")
+	)
+	(fp_line
+		(start -7.399883 3.000121)
+		(end 3.218789 3.000121)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "de8bc2b4-04ce-4045-9448-1db1e54130d5")
+	)
+	(fp_line
+		(start -3.218993 -2.999867)
+		(end -2.181276 -2.999867)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97a26954-f09f-4f2d-8117-9fe0560e681a")
+	)
+	(fp_line
+		(start -0.218999 -2.999867)
+		(end 1.818716 -2.999867)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b38b430-1607-41c7-9495-cd6f118c467b")
+	)
+	(fp_line
+		(start 3.780993 -2.999867)
+		(end 4.700092 -2.999867)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91e48c2e-f02a-4c0a-b8fd-c8353cb1b637")
+	)
+	(fp_line
+		(start 4.700092 -2.999867)
+		(end 4.700092 1.768856)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c409ba9-1138-4475-9da0-c07ee9cb78d2")
+	)
+	(pad "" np_thru_hole circle
+		(at -5.699887 0.000127)
+		(size 0.001 0.001)
+		(drill 0.999998)
+		(layers "*.Cu")
+		(uuid "e4fcf93e-1953-4c6d-bc57-f835aace476e")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.300099 0.000127)
+		(size 0.001 0.001)
+		(drill 0.999998)
+		(layers "*.Cu")
+		(uuid "554719b5-4083-4207-a6f1-72236763099c")
+	)
+	(pad "1" smd rect
+		(at 4.200017 3.499993 90)
+		(size 2.999994 1.499997)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a39b8b02-e057-4e9d-aa89-b53c7d21a080")
+	)
+	(pad "2" smd rect
+		(at -4.200017 -3.499993 90)
+		(size 2.999994 1.499997)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d96caa70-8da9-4f65-bacf-74301f0725c7")
+	)
+	(pad "3" smd rect
+		(at -1.200023 -3.499993 90)
+		(size 2.999994 1.499997)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "0527e855-366d-4809-97c3-48a4f7cbeb25")
+	)
+	(pad "4" smd rect
+		(at 2.799969 -3.499993 90)
+		(size 2.999994 1.499997)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a462cf9e-4edd-40ce-9b34-9b85e5d14411")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,139 @@
+# 電力センサー 4ch 基板 ESPHome 設定
+#
+# 構成
+#   - マイコン : Seeed Studio XIAO ESP32C6(基板にピンヘッダではんだ付け)
+#   - ADC     : ADS1115(I2C 0x48。スタック時は 0x49 / 0x4A / 0x4B を追加)
+#   - センサー : CT クランプ SCT-013-000 ×4(シングルエンド入力 + 1.65V バイアス)
+#
+# ピン割り当て(XIAO ESP32C6)
+#   D0 (GPIO0)  : LED1(白、MCU 状態表示。シンク駆動=LOW で点灯)
+#   D4 (GPIO22) : I2C SDA
+#   D5 (GPIO23) : I2C SCL
+#   ※ LED2(緑)は 3.3V 電源表示で、ソフトからは制御しない
+#
+# 校正値(cal_v / cal_a)は理論値の仮置き。手順は ../../docs/calibration.md。
+#   15A 設定(標準)   : 負荷抵抗 目標 118Ω → 15A × 118Ω / 2000 = 0.885V
+#   30A 設定(30A OP) : 負荷抵抗 目標  59Ω → 30A ×  59Ω / 2000 = 0.885V
+#
+# スタック(2〜4 枚、最大 16ch)にする場合
+#   1. 2 枚目以降の基板の I2C アドレスを変える(docs/build-guide.md 参照)
+#   2. 下の ads1115: に adc2〜adc4 を追加(コメントを外す)
+#   3. packages: に ch5〜 を追加し、script: の更新順にも ct5〜 を追加する
+
+substitutions:
+  device_name: power-sensor-4ch
+  friendly_name: 電力センサー
+  mains_voltage: "100.0"     # 電力の近似に使う電圧 [V]。200V 回路を測る ch は個別に考慮すること
+
+esphome:
+  name: ${device_name}
+  friendly_name: ${friendly_name}
+
+esp32:
+  board: esp32-c6-devkitc-1   # XIAO ESP32C6 も同じ ESP32-C6 / 4MB Flash
+  variant: esp32c6
+  flash_size: 4MB
+  framework:
+    type: esp-idf
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: "${device_name} fallback"
+    password: !secret fallback_password
+
+captive_portal:
+
+api:
+  encryption:
+    key: !secret api_encryption_key
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+logger:
+
+# XIAO ESP32C6 の RF スイッチ設定(GPIO3=LOW で有効、GPIO14=LOW で内蔵アンテナ)
+switch:
+  - platform: gpio
+    id: rf_switch_enable
+    pin: GPIO3
+    restore_mode: ALWAYS_OFF
+    internal: true
+  - platform: gpio
+    id: rf_antenna_select
+    pin: GPIO14
+    restore_mode: ALWAYS_OFF   # ON にすると外部アンテナ(U.FL)
+    internal: true
+
+status_led:
+  pin:
+    number: GPIO0    # D0: LED1(LOW で点灯)
+    inverted: true
+
+i2c:
+  sda: GPIO22        # D4
+  scl: GPIO23        # D5
+  frequency: 100kHz  # プルアップ 4.7kΩ(基板ごとに実装)。標準モードで十分
+  scan: true
+
+ads1115:
+  - id: adc1
+    address: 0x48    # 1 枚目(R23 実装 = ADDR→GND)
+  # - id: adc2
+  #   address: 0x49  # 2 枚目(R24 = ADDR→VDD)
+  # - id: adc3
+  #   address: 0x4A  # 3 枚目(R25 = ADDR→SDA)
+  # - id: adc4
+  #   address: 0x4B  # 4 枚目(R26 = ADDR→SCL)
+
+packages:
+  ch1: !include { file: ct-channel.yaml, vars: { ch: "1", label: "CH1", adc: adc1, mux: A0_GND, cal_v: "0.885", cal_a: "15.0" } }
+  ch2: !include { file: ct-channel.yaml, vars: { ch: "2", label: "CH2", adc: adc1, mux: A1_GND, cal_v: "0.885", cal_a: "15.0" } }
+  ch3: !include { file: ct-channel.yaml, vars: { ch: "3", label: "CH3", adc: adc1, mux: A2_GND, cal_v: "0.885", cal_a: "15.0" } }
+  ch4: !include { file: ct-channel.yaml, vars: { ch: "4", label: "CH4", adc: adc1, mux: A3_GND, cal_v: "0.885", cal_a: "15.0" } }
+  # 30A 設定(51Ω を追加した ch)の例: cal_a を 30.0 にする
+  # ch1: !include { file: ct-channel.yaml, vars: { ch: "1", label: "主幹 L1", adc: adc1, mux: A0_GND, cal_v: "0.885", cal_a: "30.0" } }
+  # 2 枚目の例
+  # ch5: !include { file: ct-channel.yaml, vars: { ch: "5", label: "CH5", adc: adc2, mux: A0_GND, cal_v: "0.885", cal_a: "15.0" } }
+
+# 1ch ずつ順番にサンプリングする(同じ ADS1115 の ch を同時に測ると変換が競合するため)
+interval:
+  - interval: 30s
+    then:
+      - script.execute: sample_all
+
+script:
+  - id: sample_all
+    mode: single
+    then:
+      - component.update: ct1
+      - delay: 300ms
+      - component.update: ct2
+      - delay: 300ms
+      - component.update: ct3
+      - delay: 300ms
+      - component.update: ct4
+      - delay: 300ms
+      # スタック時はここに ct5, ct6 ... を追加
+
+sensor:
+  - platform: wifi_signal
+    name: "WiFi 信号強度"
+    update_interval: 60s
+
+  - platform: template
+    name: "合計 電力(近似)"
+    unit_of_measurement: W
+    device_class: power
+    state_class: measurement
+    accuracy_decimals: 0
+    update_interval: 30s
+    lambda: |-
+      float s = 0;
+      for (auto *p : {id(p1), id(p2), id(p3), id(p4)}) {
+        if (!std::isnan(p->state)) s += p->state;
+      }
+      return s;

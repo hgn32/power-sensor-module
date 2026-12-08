@@ -1,0 +1,6 @@
+﻿Value,Designator,Footprint,Part / source,Qty,When to fit
+XIAO ESP32C6,U1,XIAO_THT_CASTELLATED,Seeed Studio XIAO ESP32C6 + 2x 1x7 pin headers,1,Main board only (always on a single board)
+BUS IN,J2,PinHeader_1x06_P2.54mm_Vertical,6-wire cable soldered directly (or 1x6 pin header),1,Stacked boards only
+BUS OUT,J3,PinHeader_1x06_P2.54mm_Vertical,6-wire cable soldered directly (or 1x6 pin header),1,Stacked boards only
+51Ω (30A OP),"R5,R6,R7,R8",R_1206_THT_P7.62,"51Ω 1206 SMD or 1/4W axial (7.62mm pitch)",0-4,Only on channels that measure up to about 30A (e.g. mains L1/L2)
+0Ω (ADDR OP),"R24,R25,R26",R_0805_2012Metric,0Ω 0805 or solder bridge,0-1,Stacked boards only: remove R23 and fit one of R24/R25/R26 to change the I2C address

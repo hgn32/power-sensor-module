@@ -1,0 +1,120 @@
+(footprint "R_1206_THT_P7.62"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "1206 pads + 7.62mm leaded resistor holes, same nets")
+	(property "Reference" "REF**"
+		(at 0 -2.3 0)
+		(layer "F.SilkS")
+		(uuid "904e8d49-320e-4e58-a776-04f31d5d9ee5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_1206_THT_P7.62"
+		(at 0 2.3 0)
+		(layer "F.Fab")
+		(uuid "13340402-dd86-4085-814d-6427008e029a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" smd roundrect
+		(at -1.4625 0)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "0b6d6ce5-271a-488e-a244-63bce58a37ee")
+	)
+	(pad "2" smd roundrect
+		(at 1.4625 0)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "6ca8e2c7-fa22-4323-9ab7-fea7247f82d7")
+	)
+	(pad "1" thru_hole circle
+		(at -3.81 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "de982870-4f89-4a98-bc8f-d65a1e1fe9d7")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e117aa96-970d-4b4a-96a0-f060b6caaa53")
+	)
+	(fp_line
+		(start -4.9 -1.4)
+		(end 4.9 -1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5a9d63d8-9999-477b-b9b5-78f7952622f1")
+	)
+	(fp_line
+		(start 4.9 -1.4)
+		(end 4.9 1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6be782e8-545c-4067-b7af-b33925e09a76")
+	)
+	(fp_line
+		(start 4.9 1.4)
+		(end -4.9 1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6a6d3345-6275-4354-bb38-1e351bbd42a0")
+	)
+	(fp_line
+		(start -4.9 1.4)
+		(end -4.9 -1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8345cdab-65e2-4645-b418-13bd0f21d8bc")
+	)
+	(fp_line
+		(start -2.6 -1.15)
+		(end 2.6 -1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c78296d3-06f2-4232-92db-01dc54458338")
+	)
+	(fp_line
+		(start -2.6 1.15)
+		(end 2.6 1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5cb131ab-cf29-45b2-b2ca-d19d5b880bac")
+	)
+	(embedded_fonts no)
+)

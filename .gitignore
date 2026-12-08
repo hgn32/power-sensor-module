@@ -2,10 +2,19 @@
 firmware/esphome/secrets.yaml
 firmware/esphome/.esphome/
 
-# EasyEDA API skill(依存関係・ローカルビルド成果物)
-.claude/skills/easyeda-api-skill/node_modules/
-.claude/skills/easyeda-api-skill/dist/
+# KiCad (per-user settings, caches, backups)
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+_autosave-*
+\#auto_saved_files#
 
-# OS / エディタ
+# OS / editor
 .DS_Store
+Thumbs.db
 *.log
+
+# Local working files
+tmp/
+.claude/settings.local.json

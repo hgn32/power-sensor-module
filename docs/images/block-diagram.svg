@@ -1,74 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1020" height="430" viewBox="0 0 1020 430" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;claude&quot; version=&quot;24.0.0&quot;&gt;&lt;diagram id=&quot;power-sensor-block&quot; name=&quot;接続図&quot;&gt;&lt;mxGraphModel dx=&quot;1000&quot; dy=&quot;500&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1020&quot; pageHeight=&quot;430&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;n1&quot; value=&quot;分電盤&amp;#xa;CTクランプ&amp;#xa;SCT-013-000 ×12&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;20&quot; y=&quot;120&quot; width=&quot;150&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n2&quot; value=&quot;3.5mmジャック&amp;#xa;CN1〜CN12&amp;#xa;(PJ-320D)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;210&quot; y=&quot;120&quot; width=&quot;140&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n3&quot; value=&quot;入力回路 ×12&amp;#xa;負荷抵抗 22Ω固定&amp;#xa;+ 0〜100Ωトリマー&amp;#xa;+ 100nFフィルタ&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;390&quot; y=&quot;100&quot; width=&quot;170&quot; height=&quot;130&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n4&quot; value=&quot;U3 ADS1115 0x48&amp;#xa;CN1〜CN4&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;600&quot; y=&quot;60&quot; width=&quot;160&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n5&quot; value=&quot;U4 ADS1115 0x49&amp;#xa;CN5〜CN8&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;600&quot; y=&quot;130&quot; width=&quot;160&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n6&quot; value=&quot;U5 ADS1115 0x4A&amp;#xa;CN9〜CN12&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;600&quot; y=&quot;200&quot; width=&quot;160&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n7&quot; value=&quot;U1 XIAO ESP32C6&amp;#xa;SDA=D4, SCL=D5&amp;#xa;LED1(D0)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;820&quot; y=&quot;110&quot; width=&quot;160&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n8&quot; value=&quot;Home Assistant&amp;#xa;(ESPHome)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;820&quot; y=&quot;280&quot; width=&quot;160&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n9&quot; value=&quot;VBIAS 1.65V 生成&amp;#xa;10k/10k分圧 + 10µF&amp;#xa;LMV358フォロワ (U2)&amp;#xa;12ch共有&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;390&quot; y=&quot;300&quot; width=&quot;170&quot; height=&quot;100&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;n10&quot; value=&quot;電源&amp;#xa;USB-C 5V → 内蔵レギュレータ 3.3V&amp;#xa;外部給電パッド TP1(3.3V) / TP2(GND)&amp;#xa;※USB-Cと外部給電の同時使用不可&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;20&quot; y=&quot;300&quot; width=&quot;300&quot; height=&quot;100&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n1&quot; target=&quot;n2&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e2&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n2&quot; target=&quot;n3&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e3&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n3&quot; target=&quot;n4&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e4&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n3&quot; target=&quot;n5&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e5&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n3&quot; target=&quot;n6&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e6&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n4&quot; target=&quot;n7&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e7&quot; value=&quot;I2C (10kプルアップ)&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n5&quot; target=&quot;n7&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e8&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n6&quot; target=&quot;n7&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e9&quot; value=&quot;Wi-Fi&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n7&quot; target=&quot;n8&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e10&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n9&quot; target=&quot;n3&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e11&quot; value=&quot;3.3V&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n10&quot; target=&quot;n9&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
-    </marker>
-  </defs>
-  <rect width="1020" height="430" fill="#ffffff"/>
-  <g font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle">
-    <!-- n1 分電盤 -->
-    <rect x="20" y="120" width="150" height="90" fill="#ffe6cc" stroke="#d79b00"/>
-    <text x="95" y="150">分電盤</text>
-    <text x="95" y="168">CTクランプ</text>
-    <text x="95" y="186">SCT-013-000 ×12</text>
-    <!-- n2 ジャック -->
-    <rect x="210" y="120" width="140" height="90" fill="#dae8fc" stroke="#6c8ebf"/>
-    <text x="280" y="150">3.5mmジャック</text>
-    <text x="280" y="168">CN1〜CN12</text>
-    <text x="280" y="186">(PJ-320D)</text>
-    <!-- n3 入力回路 -->
-    <rect x="390" y="100" width="170" height="130" fill="#dae8fc" stroke="#6c8ebf"/>
-    <text x="475" y="130">入力回路 ×12</text>
-    <text x="475" y="152">負荷抵抗 22Ω固定</text>
-    <text x="475" y="170">+ 0〜100Ωトリマー</text>
-    <text x="475" y="188">+ 100nFフィルタ</text>
-    <!-- n4-n6 ADS1115 -->
-    <rect x="600" y="60" width="160" height="50" fill="#dae8fc" stroke="#6c8ebf"/>
-    <text x="680" y="80">U3 ADS1115 0x48</text>
-    <text x="680" y="97">CN1〜CN4</text>
-    <rect x="600" y="130" width="160" height="50" fill="#dae8fc" stroke="#6c8ebf"/>
-    <text x="680" y="150">U4 ADS1115 0x49</text>
-    <text x="680" y="167">CN5〜CN8</text>
-    <rect x="600" y="200" width="160" height="50" fill="#dae8fc" stroke="#6c8ebf"/>
-    <text x="680" y="220">U5 ADS1115 0x4A</text>
-    <text x="680" y="237">CN9〜CN12</text>
-    <!-- n7 XIAO -->
-    <rect x="820" y="110" width="160" height="90" fill="#fff2cc" stroke="#d6b656"/>
-    <text x="900" y="140">U1 XIAO ESP32C6</text>
-    <text x="900" y="158">SDA=D4, SCL=D5</text>
-    <text x="900" y="176">LED1(D0)</text>
-    <!-- n8 HA -->
-    <rect x="820" y="280" width="160" height="60" fill="#ffe6cc" stroke="#d79b00"/>
-    <text x="900" y="305">Home Assistant</text>
-    <text x="900" y="323">(ESPHome)</text>
-    <!-- n9 VBIAS -->
-    <rect x="390" y="300" width="170" height="100" fill="#d5e8d4" stroke="#82b366"/>
-    <text x="475" y="325">VBIAS 1.65V 生成</text>
-    <text x="475" y="343">10k/10k分圧 + 10µF</text>
-    <text x="475" y="361">LMV358フォロワ (U2)</text>
-    <text x="475" y="379">12ch共有</text>
-    <!-- n10 電源 -->
-    <rect x="20" y="300" width="300" height="100" fill="#d5e8d4" stroke="#82b366"/>
-    <text x="170" y="325">電源</text>
-    <text x="170" y="343">USB-C 5V → 内蔵レギュレータ 3.3V</text>
-    <text x="170" y="361">外部給電パッド TP1(3.3V) / TP2(GND)</text>
-    <text x="170" y="379">※USB-Cと外部給電の同時使用不可</text>
-    <!-- edges -->
-    <line x1="170" y1="165" x2="206" y2="165" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="350" y1="165" x2="386" y2="165" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="560" y1="145" x2="596" y2="87" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="560" y1="165" x2="596" y2="155" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="560" y1="185" x2="596" y2="223" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="760" y1="85" x2="816" y2="137" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="760" y1="155" x2="816" y2="155" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="760" y1="225" x2="816" y2="173" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="900" y1="200" x2="900" y2="276" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="475" y1="300" x2="475" y2="234" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <line x1="320" y1="350" x2="386" y2="350" stroke="#333333" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
-    <!-- edge labels -->
-    <text x="788" y="146" font-size="11" fill="#333333">I2C (10kプルアップ)</text>
-    <text x="925" y="243" font-size="11" fill="#333333">Wi-Fi</text>
-    <text x="353" y="342" font-size="11" fill="#333333">3.3V</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1140" height="420" viewBox="0 0 1140 420" content="&lt;mxfile host=&quot;app.diagrams.net&quot;&gt;&lt;diagram id=&quot;power-sensor-4ch-block&quot; name=&quot;ブロック図&quot;&gt;&lt;mxGraphModel dx=&quot;1000&quot; dy=&quot;500&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1140&quot; pageHeight=&quot;420&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;ct&quot; value=&quot;CTクランプ&amp;#xa;SCT-013-000 ×4&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;20&quot; y=&quot;140&quot; width=&quot;140&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;jack&quot; value=&quot;3.5mmジャック&amp;#xa;CH1〜CH4&amp;#xa;(PJ-320D)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;190&quot; y=&quot;140&quot; width=&quot;140&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;in&quot; value=&quot;入力回路 ×4&amp;#xa;負荷抵抗 100Ω&amp;#xa;(+51Ω 30A OP)&amp;#xa;+ 50Ωトリマー&amp;#xa;100nF / 10kΩ保護&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;360&quot; y=&quot;120&quot; width=&quot;200&quot; height=&quot;130&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;adc&quot; value=&quot;ADS1115&amp;#xa;16bit 4ch&amp;#xa;I2C 0x48〜0x4B&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;590&quot; y=&quot;140&quot; width=&quot;150&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;mcu&quot; value=&quot;XIAO ESP32C6&amp;#xa;ESPHome&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;780&quot; y=&quot;140&quot; width=&quot;150&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;ha&quot; value=&quot;Home Assistant&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;970&quot; y=&quot;140&quot; width=&quot;150&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;bias&quot; value=&quot;バイアス 1.65V&amp;#xa;10k/10k分圧&amp;#xa;+ MCP6002フォロワ&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;360&quot; y=&quot;300&quot; width=&quot;200&quot; height=&quot;80&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;bus&quot; value=&quot;スタック用バス J2/J3&amp;#xa;3V3/GND/SDA/SCL&amp;#xa;→ 2〜4枚目&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;590&quot; y=&quot;300&quot; width=&quot;150&quot; height=&quot;80&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;usb&quot; value=&quot;USB-C 5V&amp;#xa;(XIAO内蔵&amp;#xa;レギュレータで3.3V)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;780&quot; y=&quot;300&quot; width=&quot;150&quot; height=&quot;80&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;led&quot; value=&quot;LED&amp;#xa;MCU(白, D0)&amp;#xa;PWR(緑, 3.3V)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;970&quot; y=&quot;300&quot; width=&quot;150&quot; height=&quot;80&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;ttl&quot; value=&quot;電力センサー 4ch 基板 ブロック図&quot; style=&quot;text;html=1;fontSize=20;fontStyle=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;20&quot; y=&quot;20&quot; width=&quot;600&quot; height=&quot;40&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e0&quot; value=&quot;&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;ct&quot; target=&quot;jack&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e1&quot; value=&quot;&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;jack&quot; target=&quot;in&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e2&quot; value=&quot;AIN0〜3&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;in&quot; target=&quot;adc&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e3&quot; value=&quot;I2C&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;adc&quot; target=&quot;mcu&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e4&quot; value=&quot;Wi-Fi&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;mcu&quot; target=&quot;ha&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e5&quot; value=&quot;VBIAS&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=0.5;exitY=0;entryX=0.5;entryY=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bias&quot; target=&quot;in&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e6&quot; value=&quot;I2C / 3.3V&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=0.5;exitY=0;entryX=0.5;entryY=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bus&quot; target=&quot;adc&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e7&quot; value=&quot;5V&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=0.5;exitY=0;entryX=0.5;entryY=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;usb&quot; target=&quot;mcu&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;e8&quot; value=&quot;&quot; style=&quot;edgeStyle=none;html=1;endArrow=block;exitX=1;exitY=0.9;entryX=0;entryY=0.2;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;mcu&quot; target=&quot;led&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker></defs>
+<rect width="1140" height="420" fill="#ffffff"/>
+<rect x="20" y="140" width="140" height="90" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.5"/>
+<text x="90.0" y="181.5" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">CTクランプ</text>
+<text x="90.0" y="198.5" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">SCT-013-000 ×4</text>
+<rect x="190" y="140" width="140" height="90" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="260.0" y="173.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">3.5mmジャック</text>
+<text x="260.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">CH1〜CH4</text>
+<text x="260.0" y="207.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">(PJ-320D)</text>
+<rect x="360" y="120" width="200" height="130" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="460.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">入力回路 ×4</text>
+<text x="460.0" y="173.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">負荷抵抗 100Ω</text>
+<text x="460.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">(+51Ω 30A OP)</text>
+<text x="460.0" y="207.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">+ 50Ωトリマー</text>
+<text x="460.0" y="224.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">100nF / 10kΩ保護</text>
+<rect x="590" y="140" width="150" height="90" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="665.0" y="173.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">ADS1115</text>
+<text x="665.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">16bit 4ch</text>
+<text x="665.0" y="207.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">I2C 0x48〜0x4B</text>
+<rect x="780" y="140" width="150" height="90" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+<text x="855.0" y="181.5" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">XIAO ESP32C6</text>
+<text x="855.0" y="198.5" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">ESPHome</text>
+<rect x="970" y="140" width="150" height="90" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+<text x="1045.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">Home Assistant</text>
+<rect x="360" y="300" width="200" height="80" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="460.0" y="328.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">バイアス 1.65V</text>
+<text x="460.0" y="345.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">10k/10k分圧</text>
+<text x="460.0" y="362.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">+ MCP6002フォロワ</text>
+<rect x="590" y="300" width="150" height="80" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.5"/>
+<text x="665.0" y="328.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">スタック用バス J2/J3</text>
+<text x="665.0" y="345.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">3V3/GND/SDA/SCL</text>
+<text x="665.0" y="362.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">→ 2〜4枚目</text>
+<rect x="780" y="300" width="150" height="80" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+<text x="855.0" y="328.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">USB-C 5V</text>
+<text x="855.0" y="345.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">(XIAO内蔵</text>
+<text x="855.0" y="362.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">レギュレータで3.3V)</text>
+<rect x="970" y="300" width="150" height="80" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+<text x="1045.0" y="328.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">LED</text>
+<text x="1045.0" y="345.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">MCU(白, D0)</text>
+<text x="1045.0" y="362.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">PWR(緑, 3.3V)</text>
+<text x="20" y="46" font-family="sans-serif" font-size="20" font-weight="bold" fill="#333">電力センサー 4ch 基板 ブロック図</text>
+<line x1="160" y1="185.0" x2="190" y2="185.0" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="330" y1="185.0" x2="360" y2="185.0" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="560" y1="185.0" x2="590" y2="185.0" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="575.0" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">AIN0〜3</text>
+<line x1="740" y1="185.0" x2="780" y2="185.0" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="760.0" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">I2C</text>
+<line x1="930" y1="185.0" x2="970" y2="185.0" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="950.0" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Wi-Fi</text>
+<line x1="460.0" y1="300" x2="460.0" y2="250" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="466.0" y="279.0" font-family="sans-serif" font-size="12" fill="#333">VBIAS</text>
+<line x1="665.0" y1="300" x2="665.0" y2="230" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="671.0" y="269.0" font-family="sans-serif" font-size="12" fill="#333">I2C / 3.3V</text>
+<line x1="855.0" y1="300" x2="855.0" y2="230" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="861.0" y="269.0" font-family="sans-serif" font-size="12" fill="#333">5V</text>
+<line x1="930" y1="221.0" x2="970" y2="316.0" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
 </svg>

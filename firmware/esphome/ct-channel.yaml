@@ -1,0 +1,47 @@
+# 1チャンネル分の定義(power-sensor-4ch.yaml から packages で読み込む)
+#
+# vars:
+#   ch     : チャンネル番号(エンティティIDに使う。例 "1")
+#   label  : 表示名(例 "CH1"、"主幹 L1")
+#   adc    : ads1115 の id
+#   mux    : ADS1115 の入力(A0_GND / A1_GND / A2_GND / A3_GND)
+#   cal_v  : 校正点の ct_clamp 出力 [V rms]
+#   cal_a  : 校正点の実電流 [A rms]
+#
+# 想定電圧 ${mains_voltage} は本体側の substitutions で定義する。
+
+sensor:
+  - platform: ads1115
+    ads1115_id: ${adc}
+    id: ct${ch}_raw
+    multiplexer: ${mux}
+    gain: 4.096          # 1.65V バイアスを中心に 0〜3.3V 振れるため 4.096 必須
+    sample_rate: 860
+    internal: true
+
+  - platform: ct_clamp
+    sensor: ct${ch}_raw
+    id: ct${ch}
+    name: "${label} 電流"
+    unit_of_measurement: A
+    device_class: current
+    state_class: measurement
+    accuracy_decimals: 2
+    update_interval: never   # 本体側の script で 1ch ずつ順番に更新する
+    sample_duration: 200ms   # 50Hz で 10 周期、60Hz で 12 周期
+    filters:
+      - calibrate_linear:
+          - 0.0 -> 0.0
+          - ${cal_v} -> ${cal_a}
+      - lambda: return x < 0.05 ? 0.0 : x;   # 無負荷時のノイズを 0 に丸める
+
+  - platform: copy
+    source_id: ct${ch}
+    id: p${ch}
+    name: "${label} 電力(近似)"
+    unit_of_measurement: W
+    device_class: power
+    state_class: measurement
+    accuracy_decimals: 0
+    filters:
+      - multiply: ${mains_voltage}
