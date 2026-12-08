@@ -115,11 +115,9 @@ module lid() {      // modelled in place (bottom face at z = 0), printed upside 
         // the only through holes: LED light guides
         for (l = leds) translate([l[0], l[1], -inner_h - 1]) cylinder(d = led_hole, h = inner_h + lid_t + 2);
         // engraved labels
-        for (i = [0:3]) label(str("CH", i + 1), jack_x[i], 5.0);
-        label("USB", usb_x, 5.0, 2.8);
+        for (i = [0:3]) label(str(i + 1), jack_x[i], 5.0);
         label("MCU", 72.0, leds[0][1], 2.2, "right");
         label("PWR", 72.0, leds[1][1], 2.2, "right");
-        label("POWER SENSOR 4CH", bw / 2, 46.0, 3.0);
         if (bus_slot) label("BUS", (bus[0] + bus[1]) / 2, 50.0, 2.4);
     }
 }

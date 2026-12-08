@@ -9951,7 +9951,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "2026/12/09"
+	(gr_text "2026/12"
 		(at 37 8 0)
 		(layer "B.SilkS")
 		(uuid "d8ec3640-1a8c-4b68-85e2-751ccdd9187a")
